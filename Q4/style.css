@@ -1,0 +1,43 @@
+
+.list-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background-color: #f0f2f5;
+    padding: 40px;
+}
+
+
+.list-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.list-card h3 {
+    text-align: center;
+    color: #1b365d;
+    margin-bottom: 20px;
+}
+
+
+.disc { list-style-type: disc; }
+.square { list-style-type: square; }
+.circle { list-style-type: circle; }
+
+.decimal { list-style-type: decimal; }
+.decimal-zero { list-style-type: decimal-leading-zero; }
+.lower-alpha { list-style-type: lower-alpha; }
+
+
+li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+@media (max-width: 768px) {
+    .list-gallery { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kathmandu Valley Image Map</title>
+</head>
+<body>
+    <h2>Kathmandu Valley Services Map</h2>
+    <p>Click on different areas of the Kathmandu Valley to learn about its services:</p>
+
+    <!-- Example image of Kathmandu Valley -->
+    <img src="./KTM.jpg" alt="Kathmandu Valley Map" usemap="#valleyMap" width="600" height="400">
+
+    <map name="valleyMap">
+        <!-- Rectangle: Tribhuvan University -->
+        <area shape="rect" coords="50,50,150,120" 
+              href="https://tribhuvan-university.edu.np/" 
+              alt="Tribhuvan University" 
+              title="Tribhuvan University - Education Hub">
+
+        <!-- Circle: Patan Durbar Square -->
+        <area shape="circle" coords="300,200,50" 
+              href="https://en.wikipedia.org/wiki/Patan_Durbar_Square" 
+              alt="Patan Durbar Square" 
+              title="Patan Durbar Square - Cultural Heritage">
+
+        <!-- Polygon: Bir Hospital -->
+        <area shape="poly" coords="400,100,450,150,420,180,380,140" 
+              href="https://nams.org.np/" 
+              alt="Bir Hospital" 
+              title="Bir Hospital - Health Services">
+    </map>
+</body>
+</html>

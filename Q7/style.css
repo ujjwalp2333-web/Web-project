@@ -1,0 +1,15 @@
+.tufaculties{
+  display: inline-block;
+  padding-right: 250px;
+}
+.program1{
+  text-decoration:underline;
+}
+.program2{
+  text-decoration:underline;
+  color: orange;
+}
+.program3{
+  color: rgb(47, 27, 30);
+  text-decoration: underline;
+}
